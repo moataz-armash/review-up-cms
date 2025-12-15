@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_navbar_titles",
+  "info": {
+    "displayName": "Navbar Titles",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "ourServices": {
+      "type": "string",
+      "required": true
+    },
+    "ourProducts": {
+      "type": "string",
+      "required": true
+    },
+    "ourClients": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

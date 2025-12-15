@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_service_items",
+  "info": {
+    "displayName": "Service Item",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subTitle": {
+      "type": "string",
+      "required": true
+    },
+    "new": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

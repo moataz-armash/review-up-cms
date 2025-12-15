@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_navbar_slugs",
+  "info": {
+    "displayName": "Navbar Slugs",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "ourServices": {
+      "type": "string",
+      "required": true
+    },
+    "ourProducts": {
+      "type": "string",
+      "required": true
+    },
+    "ourClients": {
+      "type": "string",
+      "required": true
+    }
+  }
+}
